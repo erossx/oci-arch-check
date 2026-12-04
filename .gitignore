@@ -1,0 +1,4 @@
+__pycache__/
+*.py[cod]
+*.pyz
+.DS_Store
